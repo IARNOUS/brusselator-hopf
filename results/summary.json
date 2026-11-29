@@ -1,0 +1,105 @@
+{
+  "a": 1,
+  "analytical_threshold": 2,
+  "analytical_period": 6.283185307179586,
+  "fits": {
+    "0.01": {
+      "n": 5,
+      "mu_min": 0.0019999999999997797,
+      "mu_max": 0.009999999999999787,
+      "slope": 1.3477639155095296,
+      "intercept_at_b2": -3.3713843982956026e-05,
+      "extrapolated_threshold": 2.0000250146510044,
+      "r_squared": 0.9999955128626264,
+      "log_log_exponent": 0.5021740188038949
+    },
+    "0.02": {
+      "n": 6,
+      "mu_min": 0.0019999999999997797,
+      "mu_max": 0.020000000000000018,
+      "slope": 1.3608498271171,
+      "intercept_at_b2": -0.00010475164985262354,
+      "extrapolated_threshold": 2.0000769751722527,
+      "r_squared": 0.9999764897071461,
+      "log_log_exponent": 0.5033786979959008
+    },
+    "0.05": {
+      "n": 9,
+      "mu_min": 0.0019999999999997797,
+      "mu_max": 0.04999999999999982,
+      "slope": 1.3939412592561025,
+      "intercept_at_b2": -0.00038467895727152887,
+      "extrapolated_threshold": 2.0002759649696262,
+      "r_squared": 0.9998878279859529,
+      "log_log_exponent": 0.5065814023583237
+    },
+    "0.2": {
+      "n": 24,
+      "mu_min": 0.0019999999999997797,
+      "mu_max": 0.20000000000000018,
+      "slope": 1.5739371242380835,
+      "intercept_at_b2": -0.006048925870566866,
+      "extrapolated_threshold": 2.003843181393599,
+      "r_squared": 0.9980201820069283,
+      "log_log_exponent": 0.5192593116441238
+    }
+  },
+  "numerical_checks": [
+    {
+      "b": 2.002,
+      "tighter_amplitude_relative_difference": 1.747877398372566e-10,
+      "tighter_period_relative_difference": 3.769984324719644e-12,
+      "other_initial_amplitude_relative_difference": 3.2456259901891826e-12,
+      "other_initial_period_relative_difference": 2.4802382370125997e-13
+    },
+    {
+      "b": 2.01,
+      "tighter_amplitude_relative_difference": 1.1760814544459208e-11,
+      "tighter_period_relative_difference": 3.6811664827496315e-12,
+      "other_initial_amplitude_relative_difference": 8.733080925082959e-11,
+      "other_initial_period_relative_difference": 3.064215547965432e-14
+    },
+    {
+      "b": 2.2,
+      "tighter_amplitude_relative_difference": 2.4848123558740554e-11,
+      "tighter_period_relative_difference": 4.3038794750316356e-11,
+      "other_initial_amplitude_relative_difference": 6.824540932370837e-12,
+      "other_initial_period_relative_difference": 3.3517633113433476e-12
+    }
+  ],
+  "independent_solver": {
+    "method": "Radau",
+    "b": 2.2,
+    "amplitude_relative_difference": 6.237454996949054e-11,
+    "period_relative_difference": 4.2109316034100175e-11
+  },
+  "stable_equilibrium_checks": [
+    {
+      "initial": [
+        1.05,
+        1.8
+      ],
+      "final_distance": 6.280369834735101e-16
+    },
+    {
+      "initial": [
+        1.8,
+        1.8
+      ],
+      "final_distance": 6.280369834735101e-16
+    },
+    {
+      "initial": [
+        0.6,
+        2.4
+      ],
+      "final_distance": 6.280369834735101e-16
+    }
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}
