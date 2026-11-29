@@ -1,9 +1,13 @@
-# Clarifications to the archived poster
+# Notes on the poster
 
-The PDF is the author's final supplied version, preserved unchanged. Read its claims with these qualifications:
+A few statements in the finished poster need more detail than the layout allowed.
 
-- An imaginary eigenvalue pair crossing the axis establishes the linear Hopf conditions. Nondegeneracy also requires a nonzero first Lyapunov coefficient; the cited literature supplies that result.
-- Stable/unstable spirals describe the near-threshold regime and the plotted cases, not every parameter below/above threshold. Nodes occur outside the complex-eigenvalue region.
-- Square-root amplitude scaling includes a prefactor and is asymptotic. The fitted exponent and threshold are finite-range numerical estimates.
-- The future-directions statement about a Poincaré–Bendixson trapping region is not a proof supplied by this project. Global existence, uniqueness, and attraction have not been established by these computations. An unstable equilibrium itself remains an equilibrium.
-- This repository archives the supplied final PDF; earlier generated PowerPoint drafts are not represented as its editable source.
+An imaginary eigenvalue pair crossing the axis gives the linear conditions for Hopf bifurcation. The nondegenerate case also requires a nonzero first Lyapunov coefficient. Ferčec et al. establish the negative sign for this model, which gives the supercritical classification.
+
+The equilibrium is a spiral near the threshold and in the plotted examples. Farther from the threshold, it can be a node. The boundary is (b−1−a)²=4a.
+
+The square-root amplitude law includes a constant prefactor and describes behavior as b approaches the threshold. The fitted exponent and threshold are estimates over a finite parameter range.
+
+The trapping-region argument mentioned under future directions remains to be worked through in this project. The simulations do not establish the existence, uniqueness, or global attraction of periodic orbits throughout the parameter space. Even an unstable equilibrium stays stationary if the initial condition is exactly at that equilibrium.
+
+The PDF is the final version supplied for this repository. Earlier PowerPoint drafts do not match it exactly.

@@ -8,6 +8,6 @@ Thus the trace is τ=b−1−a and determinant is Δ=a>0. The characteristic equ
 
 For b<1+a the equilibrium is locally asymptotically stable; for b>1+a it is unstable. Complex eigenvalues occur when (b−1−a)²<4a; otherwise real eigenvalues give node behavior away from the repeated-eigenvalue boundary. There is no saddle because the determinant stays positive.
 
-At b=1+a the eigenvalues are ±i√a. Near this point their real part is (b−1−a)/2, which crosses zero with derivative 1/2 as b varies. These establish the spectral and transversality conditions. A nondegenerate Hopf bifurcation additionally requires a nonzero first Lyapunov coefficient. Its negative sign, established in Ferčec et al. (2021), supplies the supercritical classification; that nonlinear calculation is not reproduced here.
+At b=1+a the eigenvalues are ±i√a. Near this point their real part is (b−1−a)/2, which crosses zero with derivative 1/2 as b varies. This gives the spectral and transversality conditions for Hopf bifurcation. A nondegenerate Hopf bifurcation additionally requires a nonzero first Lyapunov coefficient. Ferčec et al. (2021) show that this coefficient is negative, giving a supercritical bifurcation. The calculation here stops at the linear conditions.
 
 The emerging oscillation has limiting period 2π/√a. Its x half-range amplitude has leading form C(a)√(b−bc), with a nonzero prefactor; this is an asymptotic statement, not an exact formula at finite distance from threshold. The numerical fits hold a=1 fixed.

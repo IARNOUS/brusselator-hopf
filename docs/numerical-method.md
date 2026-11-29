@@ -8,27 +8,7 @@ This project integrates the original nonlinear system
 with a = 1. The analytical equilibrium is (1,b); the local stability
 threshold is b = 2, with limiting Hopf period 2*pi.
 
-## Reproduce
-
-Install the dependencies in requirements.txt and run:
-
-    python simulate.py
-
-The script writes all outputs beside itself. There is no randomness.
-Actual package versions are recorded in results/summary.json.
-
-## Files
-
-- simulate.py: complete, rerunnable computation and plotting code.
-- results/amplitudes.csv: all 24 simulated parameter values, amplitudes,
-  periods, extrema, transient lengths, and settling diagnostics.
-- results/summary.json: fits and numerical verification results.
-- results/trajectory_*.csv: sampled phase-portrait trajectories.
-- results/simulation_figures.pdf: five pages of figures, not a finished poster.
-- figures/: separate PNG and vector PDF versions of the five planned figures.
-- figures/overview.png: preview of the figure set.
-
-## Measurement and verification
+## Integration and measurement
 
 The primary integrator is scipy.integrate.solve_ivp with DOP853,
 rtol=1e-9, atol=1e-12, and maximum time step 0.3. Positive concentrations
@@ -58,15 +38,14 @@ three trajectories at b=1.8 must finish within 1e-7 of equilibrium after
 
 ## Fits and interpretation
 
-The requested b=2.01 through 2.20 range is sampled in increments of 0.01.
+The b=2.01 through 2.20 range is sampled in increments of 0.01.
 Additional b=2.002, 2.004, 2.006, 2.008 values test the asymptotic prediction
-closer to threshold. A^2 is fitted against b-2 with BOTH slope and intercept
+closer to threshold. A^2 is fitted against b-2 with both slope and intercept
 free; the threshold is therefore not imposed on the fit. Nested fitting
 ranges show dependence on distance from threshold. Log(A) versus log(b-2)
 also estimates the exponent, whose asymptotic prediction is 1/2.
 
-These fits describe deterministic simulations; R-squared is not a
-probability or proof. Numerical convergence and matching cycles from two
+R-squared measures how closely the points follow the fitted line. Numerical convergence and matching cycles from two
 initial conditions support the observed stable periodic orbit, but do not
 establish global attraction or analytically prove supercriticality.
 The first Lyapunov coefficient is not computed. See the repository README for references supporting supercriticality.

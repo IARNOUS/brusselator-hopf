@@ -1,6 +1,6 @@
 # Brusselator: numerical results
 
-All results below use a = 1 and the original nonlinear equations.
+The simulations use a = 1.
 
 The analytical equilibrium is (1,b), with local stability threshold b = 2.
 At b = 1.8 the three checked starting states converge to (1,1.8).
@@ -25,12 +25,11 @@ A free-intercept linear fit gives
     A^2 = 1.36084983 (b-2) -0.00010475
 
 Its R-squared is 0.99997649, and its extrapolated zero is
-b = 2.00007698. The zero was not imposed on the fit.
-This is a finite-range empirical fit, not an exact amplitude formula.
+b = 2.00007698. Both slope and intercept were fitted freely. This expression describes the sampled interval.
 Narrowing the range to b <= 2.010 gives an exponent of
 0.502174. Including the full range through
 2.200 gives 0.519259, showing finite-distance
-corrections. See summary.json for all nested fits.
+corrections. See `results/summary.json` for fits over each interval.
 
 The period at b=2.002 is 6.283885, close to the limiting prediction
 2*pi = 6.283185. The difference is about 0.0111%.
@@ -51,4 +50,4 @@ far from threshold. The supercritical classification is supported by Ferčec et 
 
 ## Poster
 
-The final author-supplied poster is archived at `poster/Brusselator_Poster.pdf`. See `docs/poster-notes.md` for qualifications.
+The finished poster is in `poster/Brusselator_Poster.pdf`. Additional mathematical detail is in `docs/poster-notes.md`.

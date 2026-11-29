@@ -1,18 +1,18 @@
 # Proposed research: reversible binding and stability
 
-**Status: literature scoping only. No new simulation results or verified novelty claim.**
+The next part of the project is still at the literature-review stage. One possibility is to let X and Y bind temporarily into a third species, Z.
 
-Candidate addition: X+Y ⇌ Z, with forward rate kxy and reverse rate ℓz. The corresponding three-variable model would be
+For X+Y ⇌ Z, take the binding rate to be kxy and the release rate to be ℓz. This gives
 
 $$\dot x=1-(b+1)x+ax^2y-kxy+\ell z,$$
 $$\dot y=bx-ax^2y-kxy+\ell z,$$
 $$\dot z=kxy-\ell z.$$
 
-Parameterize k=sK, ℓ=s, keeping K fixed. The equilibrium (1,b/a,Kb/a) is independent of s, so one can ask how binding speed changes stability without moving the equilibrium.
+Write k=sK and ℓ=s, with K fixed. The equilibrium (1,b/a,Kb/a) is independent of s, so one can ask how binding speed changes stability without moving the equilibrium.
 
-Questions: derive a stability boundary; determine whether varying s suppresses or restores oscillations; compare slow/fast binding; investigate additional attractors only if evidence warrants it. More species do not guarantee chaos or greater effective dimension. Fast-binding reduction requires care about stored material and cannot simply assume the original dynamics are recovered.
+The first task would be to find the stability boundary and determine whether changing s can suppress or restore oscillations. Comparing slow and fast binding may help explain any transitions. In the fast-binding limit, material held in Z still has to be accounted for when reducing the equations. Adding a species alone does not ensure chaos or even another independent degree of freedom.
 
-## Closest literature identified
+## Related papers
 
 - Smith & Dalchau (2018), *Model reduction enables Turing instability analysis of large reaction–diffusion models*, §3.1: three-species intermediate Brusselator, with a spatial-pattern focus. https://pmc.ncbi.nlm.nih.gov/articles/PMC5908523/
 - Banaji (2020), *Building oscillatory chemical reaction networks by adding reversible reactions*: oscillation inheritance under specified enlargements; existence for suitable rates, not preservation for all rates. https://arxiv.org/abs/1906.09070
@@ -22,4 +22,4 @@ Questions: derive a stability boundary; determine whether varying s suppresses o
 - Banaji, Boros & Hofbauer (2022), *Adding species to chemical reaction networks: preserving rank preserves nondegenerate behaviours*. https://arxiv.org/abs/2112.06801
 - Banaji, Boros & Hofbauer (2025), *The Inheritance of Local Bifurcations in Mass Action Networks*. https://pmc.ncbi.nlm.nih.gov/articles/PMC12085349/
 
-This is a focused preliminary review, not an exhaustive systematic search. The existence of a third species, retained oscillations, or changed frequency alone is not a novelty claim. The exact reactions and rescaled equations must be compared against prior models before claiming an original contribution.
+These papers show that extra species, preserved oscillations, and frequency changes have already been studied. Before treating this model as a new contribution, its reactions and equations need to be compared with earlier models, allowing for changes of variables and parameter scaling. The literature search is still preliminary.
