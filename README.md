@@ -1,0 +1,2 @@
+# brusselator-hopf
+Brusselator Research 
